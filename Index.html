@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khan Builders INC | Commercial &amp; Residential Construction in Miramar, FL</title>
+  <meta name="description" content="Khan Builders INC delivers trusted Commercial Construction and Residential Construction in Miramar, FL. Call (754) 215-9650 or email mkhan@khanbuildersinc.com." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://khanbuildersinc.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Khan Builders INC | Miramar, FL General Contractor" />
+  <meta property="og:description" content="Full-service Commercial Construction and Residential Construction at 3600 S State Rd 7 Suite 220, Miramar, FL 33023. Call (754) 215-9650." />
+  <meta property="og:url" content="https://khanbuildersinc.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Khan Builders INC",
+    "url": "https://khanbuildersinc.com/",
+    "logo": "https://khanbuildersinc.wordpress.com/wp-content/uploads/2026/12/logo.png?allow_lossy=1",
+    "telephone": "+1-754-215-9650",
+    "email": "mkhan@khanbuildersinc.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3600 S State Rd 7 Suite 220",
+      "addressLocality": "Miramar",
+      "addressRegion": "FL",
+      "postalCode": "33023",
+      "addressCountry": "US"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Construction Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Construction" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential Construction" } }
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-dark: #0b1120;
+      --bg-panel: #111827;
+      --bg-card: #161f33;
+      --border-light: rgba(255, 255, 255, 0.1);
+      --border-accent: rgba(245, 158, 11, 0.45);
+      --text-main: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --max-w: 1220px;
+      --header-h: 86px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* HEADER */
+    .kb-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--header-h);
+      background: rgba(11, 17, 32, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
+      z-index: 1000;
+      transition: box-shadow 0.25s ease;
+    }
+    .kb-header.scrolled { box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38); }
+    .kb-header-inner {
+      max-width: var(--max-w);
+      width: 100%;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .kb-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+      flex-shrink: 0;
+    }
+    .kb-logo-slot {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 1px solid var(--border-light);
+      padding: 5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .kb-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .kb-brand-name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .kb-brand-name span { color: var(--accent); }
+
+    .kb-nav { display: flex; align-items: center; gap: 28px; list-style: none; }
+    .kb-nav a {
+      position: relative;
+      text-decoration: none;
+      color: var(--text-body);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+    }
+    .kb-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+    .kb-nav a:hover, .kb-nav a.active { color: #ffffff; }
+    .kb-nav a:hover::after, .kb-nav a.active::after { width: 100%; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #0b1120;
+      background: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(245, 158, 11, 0.25);
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(245, 158, 11, 0.35);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 10px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    }
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: rgba(245, 158, 11, 0.08);
+      transform: translateY(-2px);
+    }
+
+    /* SECTIONS & TYPOGRAPHY */
+    .kb-section { width: 100%; padding: 88px 0; border-bottom: 1px solid var(--border-light); }
+    .kb-section-alt { background-color: var(--bg-panel); }
+    .kb-container { max-width: var(--max-w); width: 100%; margin: 0 auto; padding: 0 24px; }
+
+    .kb-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .kb-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+
+    .kb-h1, .kb-h2 {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+    .kb-h1 { font-size: clamp(2.15rem, 4vw, 3.35rem); }
+    .kb-h2 { font-size: clamp(1.9rem, 3.3vw, 2.75rem); }
+    .kb-accent-text { color: var(--accent); }
+
+    /* HERO */
+    .kb-hero {
+      padding-top: calc(var(--header-h) + 52px);
+      padding-bottom: 88px;
+      background: radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.12), transparent 45%), var(--bg-dark);
+    }
+    .kb-hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .kb-hero-desc {
+      font-size: 1.04rem;
+      color: var(--text-body);
+      line-height: 1.78;
+      margin-bottom: 28px;
+    }
+    .kb-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+    .kb-hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .kb-hero-meta strong { color: #ffffff; }
+
+    .kb-media-box {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background: var(--bg-card);
+      padding: 10px;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.45);
+    }
+    .kb-media-box img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+    .kb-media-badge {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      background: rgba(11, 17, 32, 0.92);
+      border: 1px solid var(--border-accent);
+      border-radius: 12px;
+      padding: 12px 18px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    .kb-media-badge strong { display: block; font-size: 0.92rem; color: #ffffff; }
+    .kb-media-badge span { font-size: 0.78rem; color: var(--accent); font-weight: 600; }
+
+    /* ABOUT */
+    .kb-about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .kb-body-text { font-size: 0.98rem; color: var(--text-body); line-height: 1.78; margin-bottom: 16px; }
+    .kb-checklist { list-style: none; display: flex; flex-direction: column; gap: 11px; margin: 22px 0 28px; }
+    .kb-checklist li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+    .kb-checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* CARDS & GRIDS */
+    .kb-head { max-width: 740px; margin-bottom: 42px; }
+    .kb-sub { font-size: 1.01rem; color: var(--text-body); line-height: 1.72; }
+    .kb-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .kb-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .kb-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .kb-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .kb-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .kb-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .kb-card-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .kb-card-text { font-size: 0.95rem; color: var(--text-body); line-height: 1.72; }
+    .kb-card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+    }
+    .kb-card-list li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .kb-card-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    .kb-section-cta { margin-top: 34px; }
+
+    /* CONTACT */
+    .kb-contact-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+      padding: 36px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.3);
+    }
+    .kb-contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; list-style: none; margin-bottom: 26px; }
+    .kb-contact-grid li {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .kb-contact-grid strong {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .kb-contact-grid a, .kb-contact-grid span {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+      word-break: break-word;
+    }
+    .kb-contact-grid a:hover { color: var(--accent); }
+
+    /* REVIEWS */
+    .kb-stars { color: var(--accent); font-size: 1.05rem; letter-spacing: 0.12em; margin-bottom: 12px; }
+    .kb-quote { font-size: 0.95rem; color: #e2e8f0; line-height: 1.75; margin-bottom: 18px; font-style: italic; }
+    .kb-reviewer { padding-top: 14px; border-top: 1px solid var(--border-light); }
+    .kb-reviewer strong { display: block; font-size: 0.94rem; color: #ffffff; }
+    .kb-reviewer span { font-size: 0.8rem; color: var(--text-muted); }
+
+    /* FOOTER */
+    .kb-footer {
+      width: 100%;
+      background-color: #060a14;
+      color: var(--text-body);
+      padding-top: 68px;
+      border-top: 1px solid var(--border-light);
+    }
+    .kb-footer-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1.05fr 0.7fr 1.2fr;
+      gap: 32px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border-light);
+      align-items: start;
+    }
+    .kb-footer-logo-slot {
+      width: 74px;
+      height: 74px;
+      border-radius: 14px;
+      background: #0f172a;
+      border: 1px solid var(--border-light);
+      padding: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .kb-footer-brand {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .kb-footer-brand span { color: var(--accent); }
+    .kb-footer-line { font-size: 0.92rem; color: var(--text-muted); line-height: 1.7; }
+    .kb-footer-heading {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+    .kb-footer-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; }
+    .kb-footer-list strong { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+    .kb-footer-list a { color: var(--text-body); text-decoration: none; transition: color 0.2s ease; word-break: break-word; }
+    .kb-footer-list a:hover { color: var(--accent); }
+    .kb-footer-map {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background: #111827;
+    }
+    .kb-footer-map iframe {
+      width: 100%;
+      height: 225px;
+      border: 0;
+      display: block;
+    }
+
+    .kb-footer-bottom {
+      padding: 22px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .kb-footer-credit a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .kb-footer-credit a:hover { text-decoration: underline; }
+
+    @media (max-width: 1060px) { .kb-footer-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 920px) {
+      .kb-header-cta { display: none; }
+      .kb-hero-grid, .kb-about-grid, .kb-grid-2, .kb-grid-3, .kb-contact-grid { grid-template-columns: 1fr; }
+      .kb-media-box img { height: 320px; }
+    }
+    @media (max-width: 640px) {
+      .kb-nav { gap: 14px; }
+      .kb-nav a { font-size: 0.76rem; }
+      .kb-hero { padding-top: calc(var(--header-h) + 34px); padding-bottom: 60px; }
+      .kb-section { padding: 60px 0; }
+      .kb-container, .kb-header-inner { padding: 0 16px; }
+      .kb-footer-grid { grid-template-columns: 1fr; }
+      .kb-media-box img { height: 240px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="kb-header" id="siteHeader">
+    <div class="kb-header-inner">
+      <a href="index.html" class="kb-brand">
+        <span class="kb-logo-slot" data-logo-slot>
+          <img
+            src="https://khanbuildersinc.wordpress.com/wp-content/uploads/2026/12/logo.png?allow_lossy=1"
+            alt="Khan Builders INC Logo"
+            class="kb-logo-img"
+            data-kb-logo
+          />
+        </span>
+        <span class="kb-brand-name">Khan Builders <span>INC</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="kb-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+17542159650" class="btn-primary kb-header-cta">(754) 215-9650</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="kb-section kb-hero">
+      <div class="kb-container">
+        <div class="kb-hero-grid">
+          <div>
+            <span class="kb-eyebrow"><span class="kb-dot"></span> Licensed General Contractor &bull; Miramar, FL</span>
+            <h1 class="kb-h1">Building Quality <span class="kb-accent-text">Commercial &amp; Residential</span> Spaces.</h1>
+            <p class="kb-hero-desc">
+              <strong>Khan Builders INC</strong> delivers structural craftsmanship, reliable project management, and on-time completion for <strong>Commercial Construction</strong> and <strong>Residential Construction</strong> across <strong>Miramar, FL</strong>.
+            </p>
+            <div class="kb-hero-actions">
+              <a href="tel:+17542159650" class="btn-primary">Call (754) 215-9650</a>
+              <a href="services.html" class="btn-outline">Our Services &rarr;</a>
+            </div>
+            <div class="kb-hero-meta">
+              <span><strong>Email:</strong> mkhan@khanbuildersinc.com</span>
+              <span><strong>Office:</strong> 3600 S State Rd 7 Suite 220, Miramar, FL 33023</span>
+            </div>
+          </div>
+
+          <div class="kb-media-box">
+            <img
+              src="https://www.generalcontractorlosangeles.org/wp-content/uploads/2024/03/Commercial-Construction-and-Renovation-1024x585.jpg"
+              alt="Khan Builders INC Commercial Construction and Renovation in Miramar, FL"
+              data-fallback="https://i.pinimg.com/736x/36/c9/33/36c9338ed22b92f7b666aebfb2ecfca6.jpg?nii=t"
+            />
+            <div class="kb-media-badge">
+              <strong>Khan Builders INC</strong>
+              <span>Miramar, FL 33023 &bull; Built to Last</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="kb-section kb-section-alt">
+      <div class="kb-container">
+        <div class="kb-about-grid">
+          <div class="kb-media-box">
+            <img
+              src="https://i.pinimg.com/736x/36/c9/33/36c9338ed22b92f7b666aebfb2ecfca6.jpg?nii=t"
+              alt="About Khan Builders INC Construction Team in Miramar, FL"
+              data-fallback="https://www.generalcontractorlosangeles.org/wp-content/uploads/2024/03/Commercial-Construction-and-Renovation-1024x585.jpg"
+            />
+          </div>
+
+          <div>
+            <span class="kb-eyebrow"><span class="kb-dot"></span> About Us</span>
+            <h2 class="kb-h2">Trusted Construction Expertise in <span class="kb-accent-text">South Florida</span>.</h2>
+            <p class="kb-body-text">
+              Headquartered at <strong>3600 S State Rd 7 Suite 220, Miramar, FL 33023, United States</strong>, <strong>Khan Builders INC</strong> partners with business owners, developers, and homeowners to bring ambitious building projects from blueprint to completion.
+            </p>
+            <p class="kb-body-text">
+              Whether managing a ground-up commercial build-out or constructing a custom family residence, our team maintains strict safety standards, clear budget tracking, and open communication at every milestone.
+            </p>
+            <ul class="kb-checklist">
+              <li>End-to-end permitting, engineering coordination, and site supervision</li>
+              <li>Transparent project schedules with no hidden cost surprises</li>
+              <li>Durable materials and code-compliant workmanship across Florida</li>
+            </ul>
+            <a href="about.html" class="btn-outline">More About Khan Builders INC &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="kb-section">
+      <div class="kb-container">
+        <div class="kb-head">
+          <span class="kb-eyebrow"><span class="kb-dot"></span> Our Services</span>
+          <h2 class="kb-h2">Comprehensive <span class="kb-accent-text">Construction Solutions</span>.</h2>
+          <p class="kb-sub">
+            Dedicated commercial and residential building services tailored to your vision, timeline, and budget in Miramar, FL.
+          </p>
+        </div>
+
+        <div class="kb-grid-2">
+          <article class="kb-card">
+            <div>
+              <div class="kb-num">01</div>
+              <h3 class="kb-card-title">Commercial Construction</h3>
+              <p class="kb-card-text">
+                Full-scope commercial builds, office build-outs, retail renovations, and structural upgrades engineered for business efficiency, code compliance, and minimal downtime.
+              </p>
+              <ul class="kb-card-list">
+                <li>Tenant improvements, retail spaces, and office renovations</li>
+                <li>ADA-compliant layouts and South Florida building code execution</li>
+                <li>Coordinated subcontractor scheduling for on-time delivery</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div>
+              <div class="kb-num">02</div>
+              <h3 class="kb-card-title">Residential Construction</h3>
+              <p class="kb-card-text">
+                Custom home construction, full-property remodels, room additions, and exterior upgrades built with lasting structural integrity and refined architectural finishes.
+              </p>
+              <ul class="kb-card-list">
+                <li>Ground-up custom homes and major structural additions</li>
+                <li>Kitchen, bath, and whole-home interior remodeling</li>
+                <li>High-grade materials selected for durability and curb appeal</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="kb-section-cta">
+          <a href="services.html" class="btn-primary">Explore All Services &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <section id="why-choose-us" class="kb-section kb-section-alt">
+      <div class="kb-container">
+        <div class="kb-head">
+          <span class="kb-eyebrow"><span class="kb-dot"></span> Why Choose Us</span>
+          <h2 class="kb-h2">Why Clients Build With <span class="kb-accent-text">Khan Builders INC</span>.</h2>
+          <p class="kb-sub">
+            Proven reliability, disciplined project management, and craftsmanship that stands the test of time.
+          </p>
+        </div>
+
+        <div class="kb-grid-3">
+          <article class="kb-card">
+            <div>
+              <span class="kb-tag">Quality First</span>
+              <h3 class="kb-card-title">Structural Precision</h3>
+              <p class="kb-card-text">
+                Every phase—from foundation and framing to final finish work—is inspected closely to meet high structural and aesthetic standards.
+              </p>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div>
+              <span class="kb-tag">On Schedule</span>
+              <h3 class="kb-card-title">Transparent Management</h3>
+              <p class="kb-card-text">
+                Clear milestones, proactive updates, and realistic budgets ensure you always know where your commercial or residential build stands.
+              </p>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div>
+              <span class="kb-tag">Local Expertise</span>
+              <h3 class="kb-card-title">Miramar, FL Specialists</h3>
+              <p class="kb-card-text">
+                Deep familiarity with South Florida permitting, hurricane-ready standards, and local municipal inspection workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="kb-section">
+      <div class="kb-container">
+        <div class="kb-head">
+          <span class="kb-eyebrow"><span class="kb-dot"></span> Contact Us</span>
+          <h2 class="kb-h2">Start Your Project With <span class="kb-accent-text">Khan Builders INC</span>.</h2>
+          <p class="kb-sub">
+            Reach out by phone, email, or visit our Miramar office to discuss your Commercial or Residential Construction project.
+          </p>
+        </div>
+
+        <div class="kb-contact-box">
+          <ul class="kb-contact-grid">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:+17542159650">(754) 215-9650</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:mkhan@khanbuildersinc.com">mkhan@khanbuildersinc.com</a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              <span>3600 S State Rd 7 Suite 220, Miramar, FL 33023, United States</span>
+            </li>
+          </ul>
+
+          <div class="kb-hero-actions" style="margin-bottom: 0;">
+            <a href="tel:+17542159650" class="btn-primary">Call (754) 215-9650</a>
+            <a href="mailto:mkhan@khanbuildersinc.com" class="btn-outline">Email mkhan@khanbuildersinc.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT REVIEWS SECTION -->
+    <section id="reviews" class="kb-section kb-section-alt">
+      <div class="kb-container">
+        <div class="kb-head">
+          <span class="kb-eyebrow"><span class="kb-dot"></span> Client Reviews</span>
+          <h2 class="kb-h2">What Our <span class="kb-accent-text">Clients Say</span>.</h2>
+          <p class="kb-sub">
+            Feedback from commercial and residential clients across Miramar and South Florida.
+          </p>
+        </div>
+
+        <div class="kb-grid-3">
+          <article class="kb-card">
+            <div class="kb-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="kb-quote">
+              &ldquo;Khan Builders INC handled our commercial office renovation on schedule and kept us informed through every inspection. Top-notch workmanship.&rdquo;
+            </p>
+            <div class="kb-reviewer">
+              <strong>Tariq M.</strong>
+              <span>Commercial Construction &bull; Miramar, FL</span>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div class="kb-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="kb-quote">
+              &ldquo;Our home addition exceeded expectations. Their crew was respectful, organized, and transparent about costs from day one.&rdquo;
+            </p>
+            <div class="kb-reviewer">
+              <strong>Elena R.</strong>
+              <span>Residential Construction &bull; Miramar, FL</span>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div class="kb-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="kb-quote">
+              &ldquo;Reliable general contractor with strong attention to detail. We will definitely partner with Khan Builders INC on our next build.&rdquo;
+            </p>
+            <div class="kb-reviewer">
+              <strong>David S.</strong>
+              <span>Property Developer &bull; South Florida</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="kb-footer">
+    <div class="kb-container">
+      <div class="kb-footer-grid">
+
+        <div>
+          <span class="kb-footer-logo-slot" data-logo-slot>
+            <img
+              src="https://khanbuildersinc.wordpress.com/wp-content/uploads/2026/12/logo.png?allow_lossy=1"
+              alt="Khan Builders INC Logo"
+              class="kb-logo-img"
+              data-kb-logo
+            />
+          </span>
+          <div class="kb-footer-brand">Khan Builders <span>INC</span></div>
+          <p class="kb-footer-line">
+            Trusted Commercial Construction and Residential Construction in Miramar, FL.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="kb-footer-heading">Contact Info</h3>
+          <ul class="kb-footer-list">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:+17542159650">(754) 215-9650</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:mkhan@khanbuildersinc.com">mkhan@khanbuildersinc.com</a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              <span>3600 S State Rd 7 Suite 220, Miramar, FL 33023, United States</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="kb-footer-heading">Menu</h3>
+          <ul class="kb-footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="kb-footer-heading">Location Map</h3>
+          <div class="kb-footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3586.723617597274!2d-80.2068322!3d25.9771032!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9a8b88907cbb3%3A0x4cd18f1a0b17be19!2sKhan%20Builders%20INC!5e0!3m2!1sen!2s!4v1797525149098!5m2!1sen!2s"
+              width="400"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Khan Builders INC Location Map"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="kb-footer-bottom">
+        <span>&copy; 2026 Khan Builders INC. All rights reserved.</span>
+        <span class="kb-footer-credit">Powered by <a href="https://therankinggeeks.ai/" target="_blank" rel="noopener noreferrer">The Ranking Geeks</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
+      }, { passive: true });
+
+      const fallbackLogo = '<svg viewBox="0 0 48 48" width="34" height="34" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="10" width="36" height="30" rx="5" stroke="#f59e0b" stroke-width="2.6"/><path d="M14 40V22L24 14L34 22V40" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/></svg>';
+      document.querySelectorAll('[data-kb-logo]').forEach((img) => {
+        img.addEventListener('error', function () {
+          if (!this.dataset.triedLocal) {
+            this.dataset.triedLocal = '1';
+            this.src = 'logo.png';
+          } else {
+            const slot = this.closest('[data-logo-slot]');
+            if (slot) slot.innerHTML = fallbackLogo;
+          }
+        });
+      });
+
+      document.querySelectorAll('img[data-fallback]').forEach((img) => {
+        img.addEventListener('error', function () {
+          if (!this.dataset.swapped && this.dataset.fallback) {
+            this.dataset.swapped = '1';
+            this.src = this.dataset.fallback;
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
